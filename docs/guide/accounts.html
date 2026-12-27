@@ -1,0 +1,2142 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Mail accounts in Mailfish – adding an account, importing a Thunderbird profile, server settings, identities, special folders, synchronisation, certificates and what your IMAP server supports.">
+      
+      
+        <meta name="author" content="Jan-Maurice Dahlmanns">
+      
+      
+      
+        <link rel="prev" href="first-start.html">
+      
+      
+        <link rel="next" href="reading.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Accounts - Mailfish</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../extra.css">
+    
+      <link rel="stylesheet" href="../neoteroi-mkdocs.css">
+    
+      <link rel="stylesheet" href="../mailfish.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="subject" content="documentation">
+  <meta name="copyright" content="bugfish">
+  <meta name="language" content="en">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../meta.png">
+  <meta property="og:title" content="Accounts - Mailfish">
+  <meta property="og:description" content="Mail accounts in Mailfish – adding an account, importing a Thunderbird profile, server settings, identities, special folders, synchronisation, certificates and what your IMAP server supports.">
+
+  <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#accounts" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Mailfish" class="md-header__button md-logo" aria-label="Mailfish" data-md-component="logo">
+      
+  <img src="../logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Mailfish
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Accounts
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/bugfishtm/mailfish-mail-client" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    mailfish-mail-client
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Mailfish" class="md-nav__button md-logo" aria-label="Mailfish" data-md-component="logo">
+      
+  <img src="../logo.png" alt="logo">
+
+    </a>
+    Mailfish
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/bugfishtm/mailfish-mail-client" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    mailfish-mail-client
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../screenshots.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Screenshots
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tutorials.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../download.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Download
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="first-start.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accounts
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="accounts.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accounts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#add-an-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add an account
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Add an account">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-the-servers-are-found" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the servers are found
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#import-from-thunderbird" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import from Thunderbird
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#all-settings-of-an-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        All settings of an account
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="All settings of an account">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#general" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#synchronisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Synchronisation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#certificates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Certificates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-your-server-supports" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What your server supports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#working-with-accounts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Working with accounts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-mailfish-does-not-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What Mailfish does not do
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="reading.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reading mail
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="search.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Searching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="writing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing mail
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="folders.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Folders and tags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="filters.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filters and spam protection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="contacts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contacts and Nextcloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="developer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="customization.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Customization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="settings.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="shortcuts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keyboard shortcuts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Security
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/vault.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vault and master password
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/data-location.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data location
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/sandbox.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sandbox and privacy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/design.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developers
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Developers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../developers/build.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build from source
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../developers/architecture.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../developers/testing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../warranty.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Warranty
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../support.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../license.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://bugfishtm.github.io/impressum.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Impressum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://bugfishtm.github.io/privacy.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#add-an-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add an account
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Add an account">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-the-servers-are-found" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the servers are found
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#import-from-thunderbird" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import from Thunderbird
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#all-settings-of-an-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        All settings of an account
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="All settings of an account">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#general" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#synchronisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Synchronisation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#certificates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Certificates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-your-server-supports" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What your server supports
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#working-with-accounts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Working with accounts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-mailfish-does-not-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What Mailfish does not do
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<div><h1 id="accounts">Accounts<a class="headerlink" href="#accounts" title="Permanent link">¶</a></h1>
+<p>An account is one mailbox: the server Mailfish reads from (IMAP), the server it sends through (SMTP) and the names you write under. Accounts and their passwords live in the encrypted vault. You can add as many as you like.</p>
+<h2 id="add-an-account">Add an account<a class="headerlink" href="#add-an-account" title="Permanent link">¶</a></h2>
+<p>Click <strong>Add a mail account</strong> in the empty mail view, or <strong>Settings › Accounts › Add account</strong>.</p>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/account-wizard.png" data-desc-position="bottom"><img alt="Adding a mail account" src="../screenshots/account-wizard.png"></a>
+<br>
+<figcaption>Name, address and password are enough for most providers.</figcaption>
+</figure>
+<ol>
+<li>Enter <strong>Your name</strong> (what recipients see), the <strong>E-mail address</strong> and the <strong>Password</strong>.</li>
+<li>Click <strong>Find the settings</strong>. Mailfish looks for the servers of your provider, then logs in to the incoming and the outgoing server to check that reading and sending really work.</li>
+<li>When the box says <strong>Everything works</strong>, click <strong>Add account</strong>. <strong>Review all settings</strong> opens the full editor first.</li>
+</ol>
+<p>Nothing is saved before both tests have passed. If the servers cannot be found, choose <strong>Enter the settings by hand</strong>.</p>
+<div class="admonition note">
+<p class="admonition-title">Two-factor authentication</p>
+<p>Mailfish logs in with a user name and a password. If your provider uses two-factor sign-in, create an <strong>app password</strong> in the provider's security settings and use that one. Sign-in through a browser window (OAuth2) is not supported in this version.</p>
+</div>
+<h3 id="how-the-servers-are-found">How the servers are found<a class="headerlink" href="#how-the-servers-are-found" title="Permanent link">¶</a></h3>
+<p>Mailfish asks, in this order: the DNS of your mail domain (SRV records), the configuration file the domain itself publishes, the mail exchanger of the domain, and common host names such as <code>imap.example.org</code>. All of that only talks to the name service and to your own provider.</p>
+<p><strong>Also ask the public provider database of Thunderbird</strong> is off by default. When you tick it, the <em>domain</em> of your address – never the address itself – is sent to that database, which knows the settings of many providers.</p>
+<h2 id="import-from-thunderbird">Import from Thunderbird<a class="headerlink" href="#import-from-thunderbird" title="Permanent link">¶</a></h2>
+<p>If you used Thunderbird until now, Mailfish can read its profile: <strong>Import from Thunderbird</strong> in the empty mail view, or <strong>Settings › Accounts › Import from Thunderbird…</strong>.</p>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/thunderbird-import.png" data-desc-position="bottom"><img alt="Importing a Thunderbird profile" src="../screenshots/thunderbird-import.png"></a>
+<br>
+<figcaption>You see what the profile contains before anything is imported.</figcaption>
+</figure>
+<ol>
+<li>Choose the profile. Mailfish finds the profiles of this computer; <strong>Choose a folder…</strong> opens another one, for example from a backup.</li>
+<li>Tick what you want and click <strong>Import</strong>.</li>
+<li>Enter the password of each account when Mailfish asks for it.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What is imported</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Accounts</strong></td>
+<td>IMAP accounts with their servers, all addresses, signatures and the folders for sent mail, drafts, junk, trash and archive. The messages come from the mail server.</td>
+</tr>
+<tr>
+<td><strong>Address books</strong></td>
+<td>The contacts, with their addresses, phone numbers, birthdays and notes. Mailing lists become <a href="contacts.html">categories</a>. Address books on a server (CardDAV) are set up again; enter their password under <strong>Contacts</strong>.</td>
+</tr>
+<tr>
+<td><strong>Tags</strong></td>
+<td>Names and colours.</td>
+</tr>
+<tr>
+<td><strong>Message filters</strong></td>
+<td>Translated into <a href="filters.html">rules</a>. What Mailfish has no counterpart for is named, and an incomplete rule arrives switched off.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Your passwords stay in Thunderbird</p>
+<p>Mailfish does not read saved passwords. It only reads the profile and never changes anything in it, so you can go on using Thunderbird next to Mailfish. A second import adds nothing twice.</p>
+</div>
+<p><strong>Not imported:</strong> POP3 accounts, news groups and feeds, address books in the old <code>.mab</code> format or from LDAP, and messages in <strong>Local Folders</strong>. To bring local messages along, copy them in Thunderbird into a folder of an IMAP account. An account that signs in through a browser window needs an app password.</p>
+<h2 id="all-settings-of-an-account">All settings of an account<a class="headerlink" href="#all-settings-of-an-account" title="Permanent link">¶</a></h2>
+<p><strong>Settings › Accounts › Edit…</strong>, or right-click the account in the folder list and choose <strong>Account settings…</strong>.</p>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/account-editor.png" data-desc-position="bottom"><img alt="The account editor" src="../screenshots/account-editor.png"></a>
+<br>
+<figcaption>The account editor. The sections are tabs at the top.</figcaption>
+</figure>
+<h3 id="general">General<a class="headerlink" href="#general" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name of the account</strong></td>
+<td>Shown in the folder list, for example "Work".</td>
+</tr>
+<tr>
+<td><strong>E-mail address</strong></td>
+<td>The address of the mailbox.</td>
+</tr>
+<tr>
+<td><strong>Colour</strong></td>
+<td>The coloured mark of the account in lists.</td>
+</tr>
+<tr>
+<td><strong>Account is active</strong></td>
+<td>Switched off, the account and its local copies stay, but nothing is fetched.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="servers">Servers<a class="headerlink" href="#servers" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Server</strong>, <strong>Port</strong></td>
+<td>For incoming mail usually port 993, for outgoing mail 465 or 587.</td>
+</tr>
+<tr>
+<td><strong>Encryption</strong></td>
+<td><strong>TLS</strong> is encrypted from the first byte (recommended). <strong>STARTTLS</strong> starts unencrypted and is upgraded before the login; Mailfish refuses to continue if the upgrade fails.</td>
+</tr>
+<tr>
+<td><strong>User name</strong>, <strong>Password</strong></td>
+<td>Often the e-mail address. Leave the password empty to keep the saved one.</td>
+</tr>
+<tr>
+<td><strong>Log in with the same user name and password as for incoming mail</strong></td>
+<td>For the outgoing server. Untick it if your provider uses different logins.</td>
+</tr>
+<tr>
+<td><strong>Test both connections</strong></td>
+<td>Logs in to both servers with what you entered and shows the result, including the TLS version.</td>
+</tr>
+</tbody>
+</table>
+<p>The choice <strong>None</strong> (no encryption) only exists in <a href="developer.html">advanced mode</a> and is meant for a test server on your own machine.</p>
+<h3 id="identities">Identities<a class="headerlink" href="#identities" title="Permanent link">¶</a></h3>
+<p>An identity is a sender you can write as: your name, an address of this mailbox and a signature. You choose it in the <strong>From</strong> line of a message.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong>, <strong>E-mail address</strong></td>
+<td>What recipients see as the sender.</td>
+</tr>
+<tr>
+<td><strong>Signature</strong></td>
+<td>One of the signatures from <strong>Settings › Signatures</strong>, or none.</td>
+</tr>
+<tr>
+<td><strong>Organisation</strong></td>
+<td>Optional, sent as a header line.</td>
+</tr>
+<tr>
+<td><strong>Replies go to</strong></td>
+<td>Only if answers should arrive at another address.</td>
+</tr>
+<tr>
+<td><strong>Always send a blind copy to</strong></td>
+<td>Addresses that receive a Bcc of everything this identity sends.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Add identity</strong> creates another one, for example for an alias address of the same mailbox.</p>
+<h3 id="folders">Folders<a class="headerlink" href="#folders" title="Permanent link">¶</a></h3>
+<p>Mailfish recognises the folders for <strong>Sent</strong>, <strong>Drafts</strong>, <strong>Archive</strong>, <strong>Junk</strong> and <strong>Trash</strong> from what the server announces (SPECIAL-USE) or from their names. Choose them by hand only when the detection is wrong.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Keep a copy of sent messages in the Sent folder</strong></td>
+<td>On by default. Switch it off if your provider files sent mail by itself.</td>
+</tr>
+<tr>
+<td><strong>Deleting a message</strong></td>
+<td><strong>Moves it to the trash</strong>, or <strong>Removes it at once</strong>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="synchronisation">Synchronisation<a class="headerlink" href="#synchronisation" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Push</strong></td>
+<td>on</td>
+<td>The server announces new mail in the inbox at once (IMAP IDLE).</td>
+</tr>
+<tr>
+<td><strong>Check the other folders every</strong></td>
+<td>10 minutes</td>
+<td>0 checks only when you ask for it.</td>
+</tr>
+<tr>
+<td><strong>Keep for reading without a connection</strong></td>
+<td>The last 30 days</td>
+<td>How much is downloaded in advance: nothing, 7 days, 30 days, 3 months, a year or everything. What is kept is stored encrypted and can be read without a connection.</td>
+</tr>
+<tr>
+<td><strong>Do not download in advance above</strong></td>
+<td>2048 KB</td>
+<td>Larger messages are fetched when you open them.</td>
+</tr>
+<tr>
+<td><strong>Show only the folders that are subscribed on the server</strong></td>
+<td>off</td>
+<td>Hides folders you did not subscribe to.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="certificates">Certificates<a class="headerlink" href="#certificates" title="Permanent link">¶</a></h2>
+<p>Mailfish only logs in over an encrypted connection whose certificate was verified. If the certificate of a server does not validate – self-signed, expired, wrong name – Mailfish stops <em>before</em> anything is sent and asks.</p>
+<table>
+<thead>
+<tr>
+<th>Answer</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Trust this certificate</strong></td>
+<td>Exactly this certificate is remembered for this server and port.</td>
+</tr>
+<tr>
+<td><strong>Connect once</strong></td>
+<td>Accepted until the vault is locked.</td>
+</tr>
+<tr>
+<td><strong>Do not connect</strong></td>
+<td>The connection is not made.</td>
+</tr>
+</tbody>
+</table>
+<p>You have to confirm that you checked the SHA-256 fingerprint before the first two can be chosen. If a server later presents a <em>different</em> certificate than the one you trusted, Mailfish warns in red: either the administrator renewed it, or somebody is intercepting the connection. Trusted certificates are listed under <strong>Settings › Security › Certificates you chose to trust</strong>. More in <a href="../security/design.html#connections-and-certificates">Security design</a>.</p>
+<h2 id="what-your-server-supports">What your server supports<a class="headerlink" href="#what-your-server-supports" title="Permanent link">¶</a></h2>
+<p>IMAP servers differ in what they can do. Mailfish asks each server and adapts; <strong>Settings › Accounts</strong> shows the result as chips under every account.</p>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/settings-accounts.png" data-desc-position="bottom"><img alt="Accounts with the capabilities of their servers" src="../screenshots/settings-accounts.png"></a>
+<br>
+<figcaption>A crossed-out chip is not an error – hover over it to see what Mailfish does instead.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Chip</th>
+<th>With it</th>
+<th>Without it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Push</strong> (IDLE)</td>
+<td>New mail shows up the moment the server receives it.</td>
+<td>Mailfish looks for new mail at the interval set for the account.</td>
+</tr>
+<tr>
+<td><strong>Quick sync</strong> (CONDSTORE)</td>
+<td>Only what changed since the last look is compared.</td>
+<td>The flags of all messages are compared on every check.</td>
+</tr>
+<tr>
+<td><strong>Move</strong> (MOVE)</td>
+<td>Messages are moved in one step.</td>
+<td>Moving is done as copy, then delete.</td>
+</tr>
+<tr>
+<td><strong>Special folders</strong> (SPECIAL-USE)</td>
+<td>The server says which folders are Sent, Drafts, Trash and Junk.</td>
+<td>These folders are recognised by name; you can set them in the account.</td>
+</tr>
+<tr>
+<td><strong>UIDPLUS</strong></td>
+<td>Saved drafts and sent copies are found again without searching.</td>
+<td>Saved drafts are looked up by their message id.</td>
+</tr>
+<tr>
+<td><strong>Quota</strong> (QUOTA)</td>
+<td>The server reports how much space is used.</td>
+<td>The server does not say how much space is used.</td>
+</tr>
+</tbody>
+</table>
+<p>The complete list of everything a server announces, with an explanation for each entry, is in the <a href="developer.html#server-report">server report</a> of the developer tools.</p>
+<h2 id="working-with-accounts">Working with accounts<a class="headerlink" href="#working-with-accounts" title="Permanent link">¶</a></h2>
+<p>Right-click an account in the folder list:</p>
+<table>
+<thead>
+<tr>
+<th>Menu entry</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Check for new mail</strong></td>
+<td>Synchronises all folders of the account now.</td>
+</tr>
+<tr>
+<td><strong>New message from this account</strong></td>
+<td>Opens the composer with this account as the sender.</td>
+</tr>
+<tr>
+<td><strong>New folder…</strong></td>
+<td>Creates a folder on the server.</td>
+</tr>
+<tr>
+<td><strong>Disconnect</strong> / <strong>Connect</strong></td>
+<td>Closes or opens the connections of the account.</td>
+</tr>
+<tr>
+<td><strong>Account settings…</strong></td>
+<td>Opens the account editor.</td>
+</tr>
+</tbody>
+</table>
+<p>Under <strong>Settings › Accounts</strong>, <strong>Remove account…</strong> deletes the account from Mailfish together with its local copies. Nothing on the mail server is touched. The order of the accounts there is the order in the folder list; you can also <a href="folders.html#arrange-folders-and-accounts">drag them</a> in the list itself.</p>
+<p>When a server refuses the saved password, Mailfish asks for it in a dialog; tick <strong>Save it in the encrypted vault</strong> to keep the new one.</p>
+<h2 id="what-mailfish-does-not-do">What Mailfish does not do<a class="headerlink" href="#what-mailfish-does-not-do" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>POP3</strong> is not supported. Mailfish is built around IMAP, where the mail stays on the server.</li>
+<li><strong>OAuth2</strong> sign-in is not supported; use an app password.</li>
+<li><strong>Exchange</strong> and other proprietary protocols are not supported, only their IMAP and SMTP access where the provider offers it.</li>
+</ul></div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="first-start.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: First start">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                First start
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="reading.html" class="md-footer__link md-footer__link--next" aria-label="Next: Reading mail">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Reading mail
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "content.tabs.link", "navigation.top", "navigation.footer", "search.highlight"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="../extra.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

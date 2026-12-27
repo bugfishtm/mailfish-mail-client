@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="The parts of Mailfish and what each one may do" font-family="'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif">
+  <title>The parts of Mailfish and what each one may do</title>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2dd4bf"/></marker>
+    <marker id="tail" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2dd4bf"/></marker>
+  </defs>
+  <rect width="900" height="430" rx="14" fill="#0d1117"/>
+  <rect x="30" y="40" width="270" height="150" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5"/>
+  <text x="165.0" y="83.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Window</text>
+  <text x="165.0" y="105.0" text-anchor="middle" font-size="13" fill="#8b949e">sandboxed · no Node.js</text>
+  <text x="165.0" y="124.0" text-anchor="middle" font-size="13" fill="#8b949e">no network · strict content policy</text>
+  <text x="165.0" y="143.0" text-anchor="middle" font-size="13" fill="#8b949e">React interface</text>
+  <text x="165.0" y="162.0" text-anchor="middle" font-size="13" fill="#8b949e">never sees a saved password unasked</text>
+  <rect x="345" y="70" width="130" height="90" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5"/>
+  <text x="410.0" y="102.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Bridge</text>
+  <text x="410.0" y="124.0" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', Menlo, monospace">rpc · send</text>
+  <text x="410.0" y="143.0" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', Menlo, monospace">on · pathForFile</text>
+  <line x1="300" y1="115" x2="343" y2="115" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)" marker-start="url(#tail)"/>
+  <line x1="475" y1="115" x2="518" y2="115" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)" marker-start="url(#tail)"/>
+  <rect x="520" y="40" width="350" height="150" rx="10" fill="#161b22" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="695.0" y="83.0" text-anchor="middle" font-size="16" font-weight="600" fill="#2dd4bf">Main process</text>
+  <text x="695.0" y="105.0" text-anchor="middle" font-size="13" fill="#8b949e">vault · encrypted store · key handling</text>
+  <text x="695.0" y="124.0" text-anchor="middle" font-size="13" fill="#8b949e">IMAP · SMTP · CardDAV · TLS guard</text>
+  <text x="695.0" y="143.0" text-anchor="middle" font-size="13" fill="#8b949e">HTML sanitiser · picture proxy · filters</text>
+  <text x="695.0" y="162.0" text-anchor="middle" font-size="13" fill="#8b949e">settings · checks every request</text>
+  <line x1="610" y1="190" x2="610" y2="278" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)" marker-start="url(#tail)"/>
+  <line x1="780" y1="190" x2="780" y2="278" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)" marker-start="url(#tail)"/>
+  <rect x="520" y="280" width="170" height="110" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="605.0" y="312.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Your data folder</text>
+  <text x="605.0" y="334.0" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', Menlo, monospace">vault.mailfish</text>
+  <text x="605.0" y="353.0" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', Menlo, monospace">store\</text>
+  <text x="605.0" y="372.0" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', Menlo, monospace">settings.json</text>
+  <rect x="710" y="280" width="160" height="110" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="790.0" y="312.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Your servers</text>
+  <text x="790.0" y="334.0" text-anchor="middle" font-size="13" fill="#8b949e">mail · address books</text>
+  <text x="790.0" y="353.0" text-anchor="middle" font-size="13" fill="#8b949e">pictures you allowed</text>
+  <text x="790.0" y="372.0" text-anchor="middle" font-size="13" fill="#8b949e">nothing else</text>
+  <rect x="30" y="280" width="270" height="110" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5"/>
+  <text x="165.0" y="312.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Message frame</text>
+  <text x="165.0" y="334.0" text-anchor="middle" font-size="13" fill="#8b949e">own process · own origin per message</text>
+  <text x="165.0" y="353.0" text-anchor="middle" font-size="13" fill="#8b949e">no scripts · no forms · no network</text>
+  <text x="165.0" y="372.0" text-anchor="middle" font-size="13" fill="#8b949e">cannot reach the bridge</text>
+  <line x1="165" y1="190" x2="165" y2="278" stroke="#2b3440" stroke-width="2" marker-end="url(#head)"/>
+  <text x="208.0" y="232.0" text-anchor="middle" font-size="12.5" fill="#8b949e">embeds,</text>
+  <text x="208.0" y="249.0" text-anchor="middle" font-size="12.5" fill="#8b949e">cannot read</text>
+  <path d="M 520 175 C 430 215, 400 300, 302 320" fill="none" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)"/>
+  <text x="410" y="190" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">one checked</text>
+  <text x="410" y="207" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">channel</text>
+  <text x="418" y="300" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">cleaned message,</text>
+  <text x="418" y="317" text-anchor="middle" font-size="12.5" font-weight="400" fill="#8b949e">served from memory</text>
+</svg>

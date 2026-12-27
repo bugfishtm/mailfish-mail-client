@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{#- Meta tags every page of the documentation carries, and the preview picture for shared links. -#}
+{% block extrahead %}
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="subject" content="documentation">
+  <meta name="copyright" content="bugfish">
+  <meta name="language" content="en">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="{{ 'meta.png' | url }}">
+  <meta property="og:title" content="{{ page.title }} - {{ config.site_name }}">
+  <meta property="og:description" content="{{ page.meta.description if page.meta and page.meta.description else config.site_description }}">
+{% endblock %}

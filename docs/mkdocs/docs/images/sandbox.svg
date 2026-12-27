@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="The way of a message from the mail server to the screen" font-family="'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif">
+  <title>The way of a message from the mail server to the screen</title>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2dd4bf"/></marker>
+    <marker id="stop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f85149"/></marker>
+  </defs>
+  <rect width="900" height="400" rx="14" fill="#0d1117"/>
+  <rect x="30" y="40" width="190" height="96" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="125.0" y="74.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Message</text>
+  <text x="125.0" y="96.0" text-anchor="middle" font-size="13" fill="#8b949e">HTML written by a stranger</text>
+  <text x="125.0" y="115.0" text-anchor="middle" font-size="13" fill="#8b949e">from your mail server</text>
+  <line x1="220" y1="88" x2="268" y2="88" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)"/>
+  <rect x="270" y="40" width="250" height="96" rx="10" fill="#161b22" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="395.0" y="68.0" text-anchor="middle" font-size="16" font-weight="600" fill="#2dd4bf">1 · Sanitiser</text>
+  <text x="395.0" y="90.0" text-anchor="middle" font-size="13" fill="#8b949e">main process · allow list</text>
+  <text x="395.0" y="109.0" text-anchor="middle" font-size="13" fill="#8b949e">scripts, forms, frames, handlers</text>
+  <text x="395.0" y="128.0" text-anchor="middle" font-size="13" fill="#8b949e">and outside addresses are dropped</text>
+  <line x1="520" y1="88" x2="568" y2="88" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)"/>
+  <rect x="570" y="40" width="300" height="96" rx="10" fill="#161b22" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="720.0" y="68.0" text-anchor="middle" font-size="16" font-weight="600" fill="#2dd4bf">2 · Sandboxed frame</text>
+  <text x="720.0" y="90.0" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', Menlo, monospace">mailfish-view://random-token/</text>
+  <text x="720.0" y="109.0" text-anchor="middle" font-size="13" fill="#8b949e">own process · scripts switched off</text>
+  <text x="720.0" y="128.0" text-anchor="middle" font-size="13" fill="#8b949e">no access to Mailfish or to files</text>
+  <rect x="570" y="170" width="300" height="76" rx="10" fill="#161b22" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="720.0" y="198.0" text-anchor="middle" font-size="16" font-weight="600" fill="#2dd4bf">3 · Content policy</text>
+  <text x="720.0" y="220.0" text-anchor="middle" font-size="13" fill="#8b949e">no network at all · only its own pictures</text>
+  <line x1="720" y1="136" x2="720" y2="168" stroke="#2b3440" stroke-width="2"/>
+  <line x1="640" y1="246" x2="640" y2="296" stroke="#f85149" stroke-width="2" marker-end="url(#stop)"/>
+  <text x="560.0" y="276.0" text-anchor="middle" font-size="12.5" fill="#f85149">every request cancelled</text>
+  <rect x="30" y="298" width="190" height="76" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="125.0" y="326.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Picture server</text>
+  <text x="125.0" y="348.0" text-anchor="middle" font-size="13" fill="#8b949e">sees an IP address, no more</text>
+  <line x1="268" y1="336" x2="222" y2="336" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)"/>
+  <rect x="270" y="298" width="250" height="76" rx="10" fill="#161b22" stroke="#2b3440" stroke-width="1.5"/>
+  <text x="395.0" y="323.0" text-anchor="middle" font-size="16" font-weight="600" fill="#e6edf3">Picture proxy</text>
+  <text x="395.0" y="345.0" text-anchor="middle" font-size="13" fill="#8b949e">main process · only when you allow it</text>
+  <text x="395.0" y="364.0" text-anchor="middle" font-size="13" fill="#8b949e">no cookies · no referrer · pictures only</text>
+  <path d="M 520 336 C 600 336, 760 330, 800 248" fill="none" stroke="#2dd4bf" stroke-width="2" marker-end="url(#head)"/>
+  <text x="712.0" y="352.0" text-anchor="middle" font-size="12.5" fill="#8b949e">handed to the frame</text>
+  <text x="125" y="176" text-anchor="middle" font-size="13" font-weight="400" fill="#8b949e">Three layers,</text>
+  <text x="125" y="196" text-anchor="middle" font-size="13" font-weight="400" fill="#8b949e">each one alone stops</text>
+  <text x="125" y="216" text-anchor="middle" font-size="13" font-weight="400" fill="#8b949e">code from running.</text>
+</svg>

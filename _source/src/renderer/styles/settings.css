@@ -1,0 +1,610 @@
+/*
+ * Mailfish – styles of the settings page (what app.css does not already provide).
+ * Copyright (C) 2026 Jan-Maurice Dahlmanns (Bugfish) – GPL-3.0-only.
+ */
+
+/* ------------------------------------------------------------------ */
+/* Navigation                                                           */
+/* ------------------------------------------------------------------ */
+
+.set-nav-group {
+  padding: 14px 10px 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  flex: none;
+}
+.set-nav-group.is-first {
+  padding-top: 2px;
+}
+.settings-nav .side-tab > span:first-of-type {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.set-nav-foot {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding: 16px 10px 0;
+  font-size: 11px;
+  color: var(--text-faint);
+  flex: none;
+}
+.side-tab-count.set-count-warn {
+  background: var(--warn-soft);
+  color: var(--warn);
+  font-weight: 700;
+}
+.side-tab-count > svg {
+  display: block;
+  margin: 3.5px auto 0;
+}
+
+.set-lead {
+  margin: 0 2px 16px;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+.set-note {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.set-gap {
+  margin-top: 12px;
+}
+.set-inline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Accounts                                                             */
+/* ------------------------------------------------------------------ */
+
+.set-account {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+.set-account:first-child {
+  border-top: 0;
+  padding-top: 6px;
+}
+.set-account.is-off .set-account-main {
+  opacity: 0.6;
+}
+.set-account-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  color: #fff;
+  flex: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.set-account-main {
+  flex: 1;
+  min-width: 0;
+}
+.set-account-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.set-account-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.set-account-line > svg {
+  flex: none;
+}
+.set-account-line.mono {
+  font-size: 11.5px;
+}
+.set-account-error {
+  margin-top: 6px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.set-account-error.is-warn {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+.set-account-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: none;
+  padding-top: 4px;
+}
+.set-account-actions > .toggle {
+  margin-right: 6px;
+}
+
+.set-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 7px;
+}
+.set-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 10px;
+  background: var(--success-soft);
+  color: var(--success);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: default;
+}
+.set-chip.is-off {
+  background: var(--hover);
+  color: var(--text-faint);
+  text-decoration: line-through;
+  text-decoration-color: var(--text-faint);
+}
+
+/* ------------------------------------------------------------------ */
+/* Lists of things (signatures, snippets, rules …)                      */
+/* ------------------------------------------------------------------ */
+
+.set-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.set-item:first-child {
+  border-top: 0;
+  padding-top: 4px;
+}
+.set-item-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  flex: none;
+}
+.set-item-main {
+  flex: 1;
+  min-width: 0;
+  cursor: default;
+}
+.set-item-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight: 600;
+}
+.set-item-sub {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+.set-item-preview {
+  margin-top: 6px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  max-height: 68px;
+  overflow: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.set-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+}
+.set-group-title {
+  margin: 14px 0 0;
+  padding-bottom: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  border-bottom: 1px solid var(--border);
+}
+.set-group-title:first-child {
+  margin-top: 2px;
+}
+.set-shortcut {
+  display: inline-flex;
+  align-items: center;
+  height: 19px;
+  padding: 0 7px;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  background: var(--bg-input);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+}
+.set-search {
+  width: 220px;
+}
+
+/* Editors inside dialogs */
+.set-editor {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-input);
+  overflow: hidden;
+}
+.set-editor:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+/* Doubled class: wins over the boxed look mail.css gives an editor inside a field, whatever the order of the style sheets. */
+.set-editor.set-editor > .rich-editor {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.set-editor .editor-content {
+  min-height: 150px;
+  max-height: 38vh;
+  overflow-y: auto;
+  padding: 10px 12px;
+  outline: none;
+  line-height: 1.5;
+  user-select: text;
+}
+.set-placeholders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+.set-placeholder {
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--bg-input);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  transition:
+    border-color var(--speed),
+    color var(--speed);
+}
+.set-placeholder:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.set-help {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 5px 16px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.set-help dt {
+  font-family: var(--font-mono);
+  color: var(--text);
+  white-space: nowrap;
+}
+.set-help dt.set-help-plain {
+  font-family: inherit;
+  font-weight: 600;
+  white-space: normal;
+}
+.set-help dd {
+  color: var(--text-muted);
+}
+
+/* ------------------------------------------------------------------ */
+/* Tables                                                               */
+/* ------------------------------------------------------------------ */
+
+.set-grid-tags {
+  grid-template-columns: 18px minmax(120px, 1fr) minmax(110px, 1fr) 64px;
+}
+.set-grid-rules {
+  grid-template-columns: minmax(160px, 1fr) 150px 30px;
+}
+.set-grid-pins {
+  grid-template-columns: minmax(150px, 1fr) minmax(170px, 1.4fr) 110px 30px;
+}
+.set-grid-keys {
+  grid-template-columns: minmax(180px, 1fr) 210px 150px;
+}
+.table-row > .set-item-actions {
+  justify-content: flex-end;
+  overflow: visible;
+}
+.table-row.set-key-group:hover {
+  background: var(--hover);
+}
+.set-tag-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+.set-cell-stack {
+  min-width: 0;
+}
+.set-cell-stack > div {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.set-cell-stack > div + div {
+  margin-top: 1px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+.set-wrap {
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.set-key-group {
+  height: 28px !important;
+  min-height: 28px !important;
+  background: var(--hover);
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.set-key-note {
+  display: block;
+  margin-top: 1px;
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+/* ------------------------------------------------------------------ */
+/* Storage                                                              */
+/* ------------------------------------------------------------------ */
+
+.set-facts {
+  display: flex;
+  flex-direction: column;
+}
+.set-fact {
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  align-items: baseline;
+  gap: 14px;
+  padding: 9px 0;
+  border-top: 1px solid var(--border);
+  line-height: 1.5;
+}
+.set-fact:first-child {
+  border-top: 0;
+}
+.set-fact > .mono {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.set-fact > span:nth-child(2) {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.set-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin: 4px 0 6px;
+}
+.set-stat {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-input);
+}
+.set-stat-value {
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.set-stat-label {
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+/* ------------------------------------------------------------------ */
+/* Bits and pieces                                                      */
+/* ------------------------------------------------------------------ */
+
+.set-bullets {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.set-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.set-check {
+  margin-top: 14px;
+}
+.set-check .field-hint {
+  margin-left: 26px;
+}
+
+@media (max-width: 980px) {
+  .set-account {
+    flex-wrap: wrap;
+  }
+  .set-account-actions {
+    width: 100%;
+    padding-left: 54px;
+  }
+  .set-fact {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+.check-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 8px 14px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Importing a Thunderbird profile                                      */
+/* ------------------------------------------------------------------ */
+
+.import-busy {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 16px 2px;
+  color: var(--text-muted);
+}
+
+.import-profiles {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.import-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  text-align: left;
+}
+
+.import-profile:hover {
+  border-color: var(--accent);
+  background: var(--hover);
+}
+
+.import-profile svg {
+  flex: none;
+  color: var(--accent);
+}
+
+.import-profile small {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 11.5px;
+}
+
+.import-part {
+  margin-bottom: 16px;
+}
+
+.import-part h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 6px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.import-row {
+  padding: 5px 0;
+}
+
+.import-row small {
+  display: block;
+  padding-left: 27px;
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.import-row small > span {
+  display: block;
+}
+
+.import-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-right: 12px;
+}
+
+.import-tag i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.import-none {
+  color: var(--text-muted);
+  font-size: 12.5px;
+}
+
+.import-details summary {
+  padding: 5px 0;
+  color: var(--text-muted);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.import-notes {
+  margin-top: 12px;
+}

@@ -1,0 +1,122 @@
+{
+  "name": "mailfish",
+  "productName": "Mailfish",
+  "version": "1.1.0",
+  "description": "A modern, security-focused IMAP mail and contacts client for Windows that keeps accounts, messages and the whole cache in an encrypted vault.",
+  "author": {
+    "name": "Jan-Maurice Dahlmanns (Bugfish)",
+    "email": "requests@bugfish.eu",
+    "url": "https://bugfish.eu"
+  },
+  "homepage": "https://bugfish.eu",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "npm run build && electron .",
+    "test": "npm run build && node scripts/build.mjs --tests && node dist/test/run.js",
+    "test:e2e": "npm run build && node test/e2e.mjs",
+    "screenshots": "npm run build && node test/screenshots.mjs",
+    "icon": "electron scripts/make-icon.mjs",
+    "dist": "node scripts/dist.mjs",
+    "test:live": "npm run build && node scripts/build.mjs --tests && node dist/test/run.js --live"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "hash-wasm": "^4.13.0",
+    "imapflow": "^2.15.2",
+    "lucide-react": "^1.96.0",
+    "nodemailer": "^11.4.0",
+    "parse5": "^8.1.1",
+    "playwright-core": "^1.66.1",
+    "postal-mime": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "zustand": "^5.1.1"
+  },
+  "build": {
+    "appId": "eu.bugfish.mailfish",
+    "productName": "Mailfish",
+    "copyright": "Copyright (C) 2026 Jan-Maurice Dahlmanns (Bugfish). Licensed under the GNU GPL v3.",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/main/**",
+      "dist/preload/**",
+      "dist/renderer/**",
+      "dist/LICENSE",
+      "dist/THIRD-PARTY-NOTICES.txt",
+      "package.json",
+      "!**/*.map"
+    ],
+    "extraFiles": [
+      {
+        "from": "LICENSE",
+        "to": "LICENSE.txt"
+      },
+      {
+        "from": "dist/THIRD-PARTY-NOTICES.txt",
+        "to": "THIRD-PARTY-NOTICES.txt"
+      }
+    ],
+    "asar": true,
+    "compression": "maximum",
+    "afterPack": "scripts/after-pack.cjs",
+    "npmRebuild": false,
+    "nodeGypRebuild": false,
+    "electronLanguages": [
+      "en-US"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "legalTrademarks": "Bugfish"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "differentialPackage": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "license": "LICENSE",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Mailfish",
+      "uninstallDisplayName": "Mailfish",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true,
+      "artifactName": "mailfish-${version}-setup.${ext}"
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true,
+      "grantFileProtocolExtraPrivileges": false
+    }
+  }
+}

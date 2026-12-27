@@ -1,0 +1,2 @@
+95fee53c61ca7620058416bd201a9f03d7a786fc78df8582b372fbef255161c5  mailfish-1.1.0-setup.exe
+0eaaba242d7c788024e6c453d329caee0fb4e4b06bc25d5f27d3c704aae0801f  mailfish-1.1.0-portable.7z

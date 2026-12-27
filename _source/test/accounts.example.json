@@ -1,0 +1,13 @@
+{
+  "host": "mail.example.org",
+  "accounts": [
+    {
+      "email": "first@example.org",
+      "password": "password of the first test mailbox"
+    },
+    {
+      "email": "second@example.org",
+      "password": "password of the second test mailbox"
+    }
+  ]
+}

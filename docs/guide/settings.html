@@ -1,0 +1,2701 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Reference of all Mailfish settings with their default values – appearance, reading and layout, writing, notifications, keyboard, privacy, security, storage and general options.">
+      
+      
+        <meta name="author" content="Jan-Maurice Dahlmanns">
+      
+      
+      
+        <link rel="prev" href="customization.html">
+      
+      
+        <link rel="next" href="shortcuts.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Settings reference - Mailfish</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../extra.css">
+    
+      <link rel="stylesheet" href="../neoteroi-mkdocs.css">
+    
+      <link rel="stylesheet" href="../mailfish.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="subject" content="documentation">
+  <meta name="copyright" content="bugfish">
+  <meta name="language" content="en">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../meta.png">
+  <meta property="og:title" content="Settings reference - Mailfish">
+  <meta property="og:description" content="Reference of all Mailfish settings with their default values – appearance, reading and layout, writing, notifications, keyboard, privacy, security, storage and general options.">
+
+  <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#settings-reference" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Mailfish" class="md-header__button md-logo" aria-label="Mailfish" data-md-component="logo">
+      
+  <img src="../logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Mailfish
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Settings reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/bugfishtm/mailfish-mail-client" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    mailfish-mail-client
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Mailfish" class="md-nav__button md-logo" aria-label="Mailfish" data-md-component="logo">
+      
+  <img src="../logo.png" alt="logo">
+
+    </a>
+    Mailfish
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/bugfishtm/mailfish-mail-client" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    mailfish-mail-client
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../screenshots.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Screenshots
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tutorials.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../download.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Download
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="first-start.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="accounts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accounts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="reading.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reading mail
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="search.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Searching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="writing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing mail
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="folders.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Folders and tags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="filters.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filters and spam protection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="contacts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contacts and Nextcloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="developer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="customization.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Customization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings reference
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="settings.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#accounts-signatures-snippets-and-tags" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accounts, signatures, snippets and tags
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appearance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appearance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reading-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading &amp; layout
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Reading &amp; layout">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#message-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Message list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#folder-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folder list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reading-a-message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading a message
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#writing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Writing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Writing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        New messages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#replies-and-forwarding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Replies and forwarding
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sending" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sending
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#while-writing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        While writing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notifications
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keyboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keyboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#privacy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Privacy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Security">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#master-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Master password
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#locking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Locking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secrets-on-screen-and-in-the-clipboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Secrets on screen and in the clipboard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connections-and-attachments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connections and attachments
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#storage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Storage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#general" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#about-mailfish" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About Mailfish
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="shortcuts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keyboard shortcuts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Security
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/vault.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vault and master password
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/data-location.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data location
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/sandbox.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sandbox and privacy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/design.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developers
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Developers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../developers/build.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build from source
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../developers/architecture.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../developers/testing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../warranty.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Warranty
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../support.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../license.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://bugfishtm.github.io/impressum.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Impressum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://bugfishtm.github.io/privacy.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#accounts-signatures-snippets-and-tags" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accounts, signatures, snippets and tags
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appearance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appearance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reading-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading &amp; layout
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Reading &amp; layout">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#message-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Message list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#folder-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folder list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reading-a-message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading a message
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#writing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Writing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Writing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#new-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        New messages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#replies-and-forwarding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Replies and forwarding
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sending" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sending
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#while-writing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        While writing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notifications
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keyboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keyboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#privacy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Privacy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Security">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#master-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Master password
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#locking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Locking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secrets-on-screen-and-in-the-clipboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Secrets on screen and in the clipboard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connections-and-attachments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connections and attachments
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#storage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Storage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#general" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#about-mailfish" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About Mailfish
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<div><h1 id="settings-reference">Settings reference<a class="headerlink" href="#settings-reference" title="Permanent link">¶</a></h1>
+<p><strong>Settings</strong> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-comma">,</kbd></span>) is divided into pages. This reference lists every option with its default. Changes apply at once.</p>
+<p>The pages are grouped the way the settings show them: <strong>Mail</strong> (Accounts, Signatures, Text snippets, Tags), <strong>Look and behaviour</strong> (Appearance, Reading &amp; layout, Writing, Notifications, Keyboard), <strong>Protection</strong> (Privacy, Security, Storage) and <strong>Program</strong> (General, About Mailfish).</p>
+<h2 id="accounts-signatures-snippets-and-tags">Accounts, signatures, snippets and tags<a class="headerlink" href="#accounts-signatures-snippets-and-tags" title="Permanent link">¶</a></h2>
+<p>These four pages hold what belongs to your mail, and all of it is stored in the encrypted vault:</p>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Described in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Accounts</strong></td>
+<td><a href="accounts.html">Accounts</a></td>
+</tr>
+<tr>
+<td><strong>Signatures</strong></td>
+<td><a href="writing.html#signatures">Writing mail › Signatures</a></td>
+</tr>
+<tr>
+<td><strong>Text snippets</strong></td>
+<td><a href="writing.html#text-snippets">Writing mail › Text snippets</a></td>
+</tr>
+<tr>
+<td><strong>Tags</strong></td>
+<td><a href="folders.html#tags">Folders and tags › Tags</a></td>
+</tr>
+</tbody>
+</table>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/settings-accounts.png" data-desc-position="bottom"><img alt="The accounts page of the settings" src="../screenshots/settings-accounts.png"></a>
+<br>
+<figcaption>The accounts page.</figcaption>
+</figure>
+<h2 id="appearance">Appearance<a class="headerlink" href="#appearance" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theme</td>
+<td>Abyss</td>
+<td>Colours of the program. See <a href="customization.html">Customization</a>.</td>
+</tr>
+<tr>
+<td>Accent colour</td>
+<td>accent of the theme</td>
+<td>Colour of buttons, links, selections and the unread marker.</td>
+</tr>
+<tr>
+<td>Size</td>
+<td>100 %</td>
+<td>Scales text and controls of the whole window: 80, 90, 100, 110, 125 or 150 %.</td>
+</tr>
+<tr>
+<td>Density</td>
+<td>Comfortable</td>
+<td><strong>Compact</strong> shows more messages and folders in the same space.</td>
+</tr>
+<tr>
+<td>Font</td>
+<td>empty</td>
+<td>A font installed on this computer. Empty uses the built-in font (Inter).</td>
+</tr>
+<tr>
+<td>Animations</td>
+<td>on</td>
+<td>Short transitions when dialogs open and things change.</td>
+</tr>
+<tr>
+<td>Folder list</td>
+<td>250</td>
+<td>Width of the folder list in pixels (180 to 520).</td>
+</tr>
+<tr>
+<td>Message list, reading pane on the right</td>
+<td>400</td>
+<td>Width of the message list (260 to 1200).</td>
+</tr>
+<tr>
+<td>Message list, reading pane below</td>
+<td>300</td>
+<td>Height of the message list (140 to 1200).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="reading-layout">Reading &amp; layout<a class="headerlink" href="#reading-layout" title="Permanent link">¶</a></h2>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/settings-reading.png" data-desc-position="bottom"><img alt="Reading and layout settings" src="../screenshots/settings-reading.png"></a>
+<br>
+<figcaption>How the mail view is arranged and how messages are shown.</figcaption>
+</figure>
+<h3 id="message-list">Message list<a class="headerlink" href="#message-list" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reading pane</td>
+<td>Right</td>
+<td><strong>Right</strong>, <strong>Below</strong> or <strong>Off</strong>. Off opens a message in a tab of its own.</td>
+</tr>
+<tr>
+<td>Group conversations</td>
+<td>on</td>
+<td>Messages that answer each other are shown as one entry.</td>
+</tr>
+<tr>
+<td>Group by date</td>
+<td>on</td>
+<td>Headings such as "Today" and "Yesterday", while the list is sorted by date.</td>
+</tr>
+<tr>
+<td>Sender pictures</td>
+<td>on</td>
+<td>A coloured circle with the initials of the sender, in the list and above the open message.</td>
+</tr>
+<tr>
+<td>Preview text</td>
+<td>1 line</td>
+<td>Lines of the message text under the subject: none, 1, 2 or 3.</td>
+</tr>
+<tr>
+<td>Sort by</td>
+<td>Date, newest first</td>
+<td>Date, Sender, Subject or Size, in either direction.</td>
+</tr>
+<tr>
+<td>Short dates</td>
+<td>on</td>
+<td>The time for today, "Yesterday", the weekday for this week, otherwise the date. Off: always the full date and time.</td>
+</tr>
+<tr>
+<td>Technical columns</td>
+<td>off</td>
+<td>Spam points, size and UID of every message. Needs <a href="developer.html">advanced mode</a>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="folder-list">Folder list<a class="headerlink" href="#folder-list" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Section "All accounts"</td>
+<td>on</td>
+<td>"All inboxes", "Unread" and the others, for all accounts together. Off: the list starts with your accounts.</td>
+</tr>
+<tr>
+<td>Entries of this section</td>
+<td>five</td>
+<td>Which of <strong>All inboxes</strong>, <strong>Unread</strong>, <strong>Flagged</strong>, <strong>Drafts</strong>, <strong>Sent</strong>, <strong>Archive</strong>, <strong>Junk</strong> and <strong>Trash</strong> are shown.</td>
+</tr>
+<tr>
+<td>Section "Tags"</td>
+<td>on</td>
+<td>The list of your tags.</td>
+</tr>
+<tr>
+<td>Section "Saved searches"</td>
+<td>on</td>
+<td>Appears as soon as you have saved a search.</td>
+</tr>
+<tr>
+<td>Numbers next to an account</td>
+<td>Unread / read</td>
+<td><strong>Unread / read</strong>, <strong>Unread / all</strong>, <strong>Only unread</strong> or <strong>None</strong> – for all folders of the account together, without junk and trash.</td>
+</tr>
+<tr>
+<td>Numbers next to folders</td>
+<td>Unread</td>
+<td><strong>Unread</strong>, <strong>All messages</strong> or <strong>None</strong>. Drafts always show how many there are.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="reading-a-message">Reading a message<a class="headerlink" href="#reading-a-message" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mark as read automatically</td>
+<td>on</td>
+<td>An opened message counts as read after the time below.</td>
+</tr>
+<tr>
+<td>… after</td>
+<td>1 second</td>
+<td>0 marks a message the moment it is opened.</td>
+</tr>
+<tr>
+<td>Text size</td>
+<td>14</td>
+<td>Size of the text in messages, 9 to 28.</td>
+</tr>
+<tr>
+<td>Prefer plain text</td>
+<td>off</td>
+<td>Shows the plain-text version when a message has one.</td>
+</tr>
+<tr>
+<td>Dark reading mode</td>
+<td>off</td>
+<td>With a dark theme, formatted messages are shown with inverted colours; pictures keep theirs.</td>
+</tr>
+<tr>
+<td>Fixed-width font for plain text</td>
+<td>off</td>
+<td>Plain messages in a typewriter font.</td>
+</tr>
+<tr>
+<td>Fold away quoted text</td>
+<td>on</td>
+<td>Quoted earlier messages are folded and open with a click.</td>
+</tr>
+<tr>
+<td>After deleting or moving the open message</td>
+<td>The next</td>
+<td>Which message is shown then: <strong>The next</strong>, <strong>The previous</strong> or <strong>None</strong>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="writing">Writing<a class="headerlink" href="#writing" title="Permanent link">¶</a></h2>
+<h3 id="new-messages">New messages<a class="headerlink" href="#new-messages" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Format</td>
+<td>Formatted</td>
+<td><strong>Formatted</strong> or <strong>Plain text</strong>. Formatted messages also carry a plain-text version.</td>
+</tr>
+<tr>
+<td>Font of the editor</td>
+<td>empty</td>
+<td>A font installed on this computer; empty uses the font of the program.</td>
+</tr>
+<tr>
+<td>Text size of the editor</td>
+<td>14</td>
+<td>9 to 28.</td>
+</tr>
+<tr>
+<td>Check spelling</td>
+<td>on</td>
+<td>Underlines unknown words, using the dictionaries of Windows. Nothing is downloaded.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="replies-and-forwarding">Replies and forwarding<a class="headerlink" href="#replies-and-forwarding" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quote the original message</td>
+<td>on</td>
+<td>Puts the message you answer into your reply.</td>
+</tr>
+<tr>
+<td>Start writing</td>
+<td>Above the quote</td>
+<td>Where the cursor is placed in a reply: above or below the quoted text.</td>
+</tr>
+<tr>
+<td>Forward messages</td>
+<td>In the text</td>
+<td><strong>In the text</strong>, or <strong>As attachment</strong> – the original unchanged as a file, with all its header lines.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sending">Sending<a class="headerlink" href="#sending" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time to undo sending</td>
+<td>8 seconds</td>
+<td>A sent message waits this long in the outbox. 0 sends at once, the longest wait is 120 seconds.</td>
+</tr>
+<tr>
+<td>Ask before sending without a subject</td>
+<td>on</td>
+<td></td>
+</tr>
+<tr>
+<td>Ask when an attachment seems to be missing</td>
+<td>on</td>
+<td>When the text mentions an attachment but no file is attached.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="while-writing">While writing<a class="headerlink" href="#while-writing" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Save drafts automatically</td>
+<td>every 30 seconds</td>
+<td>How often an unfinished message is saved to the Drafts folder. 0 saves only when you choose <strong>Save as draft</strong>.</td>
+</tr>
+<tr>
+<td>Insert snippets by typing their shortcut</td>
+<td>on</td>
+<td>A shortcut such as <code>;thanks</code> followed by a space, <span class="keys"><kbd class="key-enter">Enter</kbd></span> or <span class="keys"><kbd class="key-tab">Tab</kbd></span> is replaced by the snippet.</td>
+</tr>
+<tr>
+<td>Remember the addresses I write to</td>
+<td>on</td>
+<td>Recipients that are not in your contacts are added to <strong>Collected addresses</strong>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="notifications">Notifications<a class="headerlink" href="#notifications" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Show a notification</td>
+<td>on</td>
+<td>A Windows notification for new, unread mail while the window is not in front. Never for junk.</td>
+</tr>
+<tr>
+<td>What a notification shows</td>
+<td>Nothing</td>
+<td><strong>Nothing</strong> about the message, the <strong>Sender</strong>, or <strong>Sender and subject</strong>.</td>
+</tr>
+<tr>
+<td>Only for the inbox</td>
+<td>on</td>
+<td>Off: also for new mail in other folders.</td>
+</tr>
+<tr>
+<td>Mark on the taskbar icon</td>
+<td>on</td>
+<td>A red dot while there are unread messages in your inboxes.</td>
+</tr>
+</tbody>
+</table>
+<p>A locked Mailfish is not connected and shows no notifications.</p>
+<h2 id="keyboard">Keyboard<a class="headerlink" href="#keyboard" title="Permanent link">¶</a></h2>
+<p>Every shortcut can be changed. See <a href="shortcuts.html">Keyboard shortcuts</a>.</p>
+<h2 id="privacy">Privacy<a class="headerlink" href="#privacy" title="Permanent link">¶</a></h2>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/settings-privacy.png" data-desc-position="bottom"><img alt="Privacy settings" src="../screenshots/settings-privacy.png"></a>
+<br>
+<figcaption>What a message may load, and what your own mail gives away.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Load pictures from the web</td>
+<td>When I allow it</td>
+<td><strong>Never</strong>, <strong>When I allow it</strong> or <strong>Always</strong>. See <a href="../security/sandbox.html#pictures-from-the-web">Sandbox and privacy</a>.</td>
+</tr>
+<tr>
+<td>Block tracking pixels</td>
+<td>on</td>
+<td>Invisible one-pixel pictures and addresses of known tracking services are left out even when pictures are loaded.</td>
+</tr>
+<tr>
+<td>Senders with their own rule</td>
+<td>none</td>
+<td>The decisions made with <strong>Always load pictures from this sender</strong>, for an address or a whole domain.</td>
+</tr>
+<tr>
+<td>When a sender asks for a read receipt</td>
+<td>Never answer</td>
+<td><strong>Never answer</strong> or <strong>Ask me</strong>. A receipt is only ever sent when you say yes.</td>
+</tr>
+<tr>
+<td>Ask before a link is opened</td>
+<td>When suspicious</td>
+<td><strong>Always, and show the full address</strong>, <strong>When suspicious</strong> (the visible text names a different address than the link), or <strong>Never</strong>.</td>
+</tr>
+<tr>
+<td>Remove tracking parameters from links</td>
+<td>on</td>
+<td>Additions such as <code>utm_source</code>, <code>fbclid</code> or <code>gclid</code> are cut off before a link is opened.</td>
+</tr>
+<tr>
+<td>Write the date of sent messages in UTC</td>
+<td>off</td>
+<td>Hides your time zone in the Date line.</td>
+</tr>
+<tr>
+<td>Name Mailfish in sent messages</td>
+<td>off</td>
+<td>Adds a User-Agent line with program name and version.</td>
+</tr>
+<tr>
+<td>Tell the mail server which program connects</td>
+<td>off</td>
+<td>Sends name and version of Mailfish with the IMAP ID command.</td>
+</tr>
+</tbody>
+</table>
+<p>The page ends with <strong>What Mailfish connects to</strong> – the complete list is in <a href="../security/sandbox.html#what-mailfish-connects-to">Sandbox and privacy</a>.</p>
+<h2 id="security">Security<a class="headerlink" href="#security" title="Permanent link">¶</a></h2>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/settings-security.png" data-desc-position="bottom"><img alt="Security settings" src="../screenshots/settings-security.png"></a>
+<br>
+<figcaption>Master password, locking, secrets and connections.</figcaption>
+</figure>
+<h3 id="master-password">Master password<a class="headerlink" href="#master-password" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Master password</td>
+<td>–</td>
+<td><strong>Change…</strong> encrypts the vault again with a fresh key and salt. See <a href="../security/vault.html#change-the-master-password">Vault and master password</a>.</td>
+</tr>
+<tr>
+<td>Protection against guessing</td>
+<td>Standard</td>
+<td><strong>Standard</strong> (64 MiB), <strong>Strong</strong> (256 MiB) or <strong>Maximum</strong> (1 GiB) of memory for every attempt. Changing it asks for the master password.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="locking">Locking<a class="headerlink" href="#locking" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lock automatically when idle</td>
+<td>15 minutes</td>
+<td>Never, 1, 5, 15, 30 or 60 minutes, or 4 hours without input in Mailfish.</td>
+</tr>
+<tr>
+<td>Lock when Windows is locked or goes to sleep</td>
+<td>on</td>
+<td></td>
+</tr>
+<tr>
+<td>Lock when the window is minimised</td>
+<td>off</td>
+<td>While locked, Mailfish does not fetch mail and cannot notify you.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="secrets-on-screen-and-in-the-clipboard">Secrets on screen and in the clipboard<a class="headerlink" href="#secrets-on-screen-and-in-the-clipboard" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ask for the master password before showing a saved password</td>
+<td>on</td>
+<td>Applies to revealing the password of a mail account or an address book.</td>
+</tr>
+<tr>
+<td>Clear copied secrets from the clipboard</td>
+<td>30 seconds</td>
+<td>A copied password is removed again after this time. 0 leaves it there.</td>
+</tr>
+<tr>
+<td>Hide the window from screen capture</td>
+<td>off</td>
+<td>Screenshots, recordings and screen sharing do not show the Mailfish window.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="connections-and-attachments">Connections and attachments<a class="headerlink" href="#connections-and-attachments" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oldest TLS version accepted</td>
+<td>TLS 1.2</td>
+<td><strong>TLS 1.2</strong> or <strong>TLS 1.3 only</strong>.</td>
+</tr>
+<tr>
+<td>Trust the certificate authorities installed in Windows</td>
+<td>on</td>
+<td>Needed when your organisation runs its own certificate authority. Off: only the public authorities built into Mailfish count.</td>
+</tr>
+<tr>
+<td>Mark attachments that can run code</td>
+<td>on</td>
+<td>Programs, scripts, shortcuts, disk images, web pages and Office files with macros get a warning sign. Such files can only be saved, never opened directly – whatever is set here.</td>
+</tr>
+<tr>
+<td>Certificates you chose to trust</td>
+<td>none</td>
+<td>Certificates you accepted for a server although they did not validate. Remove one to be asked again.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="storage">Storage<a class="headerlink" href="#storage" title="Permanent link">¶</a></h2>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/settings-storage.png" data-desc-position="bottom"><img alt="Storage settings" src="../screenshots/settings-storage.png"></a>
+<br>
+<figcaption>Where the data is, what is stored and how much room it takes.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Entry</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where Mailfish keeps its data</td>
+<td>The data folder and why it is used. <strong>Change location…</strong> moves it – see <a href="../security/data-location.html">Data location</a>.</td>
+</tr>
+<tr>
+<td>What is stored, and how</td>
+<td>The three parts of the data folder: vault, encrypted store and settings.</td>
+</tr>
+<tr>
+<td>Local copies of your mail</td>
+<td>How much room the copies of each account take. <strong>Clear local copies</strong> deletes them on this computer only; they are fetched again when needed.</td>
+</tr>
+<tr>
+<td>New cache key</td>
+<td>Throws the cached mail away and encrypts what follows with a fresh random key. Contacts, the junk filter data and unsent messages are kept.</td>
+</tr>
+<tr>
+<td>Save an encrypted backup</td>
+<td>Writes a backup folder – see <a href="../security/data-location.html#backup">Backup</a>.</td>
+</tr>
+<tr>
+<td>Portable use</td>
+<td>How to keep everything next to the program – see <a href="../security/data-location.html#portable-mode">Portable mode</a>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="general">General<a class="headerlink" href="#general" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Advanced mode</td>
+<td>off</td>
+<td>Shows the <a href="developer.html">developer tools</a> and allows unencrypted test connections.</td>
+</tr>
+<tr>
+<td>After unlocking, show</td>
+<td>All inboxes</td>
+<td><strong>All inboxes</strong>, or <strong>Where I was</strong> – the folder that was open last.</td>
+</tr>
+<tr>
+<td>Ask before deleting permanently</td>
+<td>on</td>
+<td>Applies to <strong>Delete permanently</strong> and to deleting from the trash.</td>
+</tr>
+<tr>
+<td>Ask before closing a message I am writing</td>
+<td>on</td>
+<td>Offers to save it as a draft or to discard it. Off: it is saved as a draft without asking.</td>
+</tr>
+<tr>
+<td>After I move messages into a folder</td>
+<td>Offer it in a note</td>
+<td>What the <a href="filters.html#the-filter-assistant">filter assistant</a> does: <strong>Open the assistant</strong>, <strong>Offer it in a note</strong> or <strong>Do nothing</strong>.</td>
+</tr>
+<tr>
+<td>Show the Mailfish icon (notification area)</td>
+<td>on</td>
+<td>The small icon next to the clock. It shows a red dot while unread mail is waiting; its menu opens Mailfish, writes a message, checks for new mail, locks the vault and quits.</td>
+</tr>
+<tr>
+<td>Keep running when the window is closed</td>
+<td>off</td>
+<td>Closing the window hides it; Mailfish goes on receiving mail. <strong>Quit Mailfish</strong> in the menu of the icon ends it.</td>
+</tr>
+<tr>
+<td>Hide the window when it is minimised</td>
+<td>off</td>
+<td>The button on the taskbar disappears; a click on the icon brings the window back.</td>
+</tr>
+<tr>
+<td>Empty the trash (when Mailfish is closed)</td>
+<td>off</td>
+<td>Empties the Trash folder of every connected account on the server. This cannot be undone.</td>
+</tr>
+<tr>
+<td>Reset all settings</td>
+<td>–</td>
+<td>Puts every option back to its standard value. Accounts and everything else in the vault are not touched.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">The vault while the window is hidden</p>
+<p>Hidden in the notification area, Mailfish stays unlocked until the <a href="#locking">automatic lock</a> closes the vault. <strong>Lock when the window is minimised</strong> also locks it when the window is hidden.</p>
+</div>
+<h2 id="about-mailfish">About Mailfish<a class="headerlink" href="#about-mailfish" title="Permanent link">¶</a></h2>
+<figure class="shot">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../screenshots/settings-about.png" data-desc-position="bottom"><img alt="The About page" src="../screenshots/settings-about.png"></a>
+<br>
+<figcaption>Version, licence and the third-party notices.</figcaption>
+</figure>
+<p>Shows the version of Mailfish and of the components it is built on, the licence, and the notices of all included software and fonts. Mailfish does not check for updates – see <a href="../download.html">Download</a>.</p></div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="customization.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Customization">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Customization
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="shortcuts.html" class="md-footer__link md-footer__link--next" aria-label="Next: Keyboard shortcuts">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Keyboard shortcuts
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "content.tabs.link", "navigation.top", "navigation.footer", "search.highlight"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="../extra.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

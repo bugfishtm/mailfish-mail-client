@@ -1,0 +1,30 @@
+# This is just an internal File to ignore Files during git operations
+
+# Block a File
+# folder/file.php
+# Block a Folder
+# folder/
+
+# Ignore all htaccess & htpasswd Files
+# **/.htaccess*
+# **/.htpasswd*
+
+# Dependencies and build output of the source (recreated by "npm install" and "npm run dist")
+_source/node_modules/
+_source/dist/
+_source/release/
+
+# The mailboxes the live tests log in to (copy test/accounts.example.json). Never commit this file.
+_source/test/.accounts.json
+
+# Test leftovers: data folders and screenshots of test runs
+_source/test/.e2e/
+_source/test/.shots/
+_source/.test-data/
+*.log
+
+# Output of "mkdocs build" before it is copied into docs/
+docs/mkdocs/site/
+
+# Reference repository used as a template for this structure
+EXAMPLEREPO/
